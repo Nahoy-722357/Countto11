@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://5hajajh0xvad"]
+
+[ext_resource type="PackedScene" uid="uid://bsxbg2bachok0" path="res://Scenes and Scripts/number_display_parent.tscn" id="1_88j0f"]
+
+[node name="NumberDisplay5" unique_id=382899445 instance=ExtResource("1_88j0f")]
+
+[node name="Label" parent="." index="0" unique_id=1795953695]
+text = "5"

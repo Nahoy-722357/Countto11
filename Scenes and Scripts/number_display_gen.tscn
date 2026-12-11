@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://brkm3b0yhqbl"]
+
+[ext_resource type="Script" uid="uid://d21wafnq757e5" path="res://Scenes and Scripts/number_display_gen.gd" id="1_p7lmq"]
+
+[node name="NumberDisplayGen" type="Node2D" unique_id=1639293308]
+script = ExtResource("1_p7lmq")

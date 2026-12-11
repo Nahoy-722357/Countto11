@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c8erufylq6leg"]
+
+[ext_resource type="Shader" uid="uid://bwebuxkva8drx" path="res://Count to 11 Assets/CRT.gdshader" id="1_20qip"]
+
+[resource]
+shader = ExtResource("1_20qip")
+shader_parameter/curvature = 0.230000010925
+shader_parameter/scanline_strength = 0.022000001045
+shader_parameter/scanline_count = 535.0000230375
+shader_parameter/scanline_speed = -1.7509996081724992
+shader_parameter/mask_strength = 0.0150000007125
+shader_parameter/mask_size = 3.8370001347575
+shader_parameter/chroma_offset = 3.9670001884325
+shader_parameter/vignette_strength = 1.37200006517
+shader_parameter/brightness = 1.0850000277875
+shader_parameter/flicker = 0.0510000024225
+shader_parameter/noise_amount = 0.0590000028025
+shader_parameter/border_color = Color(0, 0, 0, 1)

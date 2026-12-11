@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://5wsut3aiw0d3"]
+
+[ext_resource type="Shader" uid="uid://c1tocjgwd81tm" path="res://Count to 11 Assets/StartBG.gdshader" id="1_80rrr"]
+
+[resource]
+shader = ExtResource("1_80rrr")
+shader_parameter/speed = 0.1
+shader_parameter/pixelation = 0.095
+shader_parameter/zoom = 2.0
+shader_parameter/gradient_pixelation = 0.0010000000475
+shader_parameter/background_threshold = 0.0
+shader_parameter/color_low_threshold = 0.0
+shader_parameter/color_mid_threshold = 0.350000016625
+shader_parameter/color_low = Color(0.13725491, 0.45490196, 0.67058825, 1)
+shader_parameter/color_mid = Color(1, 0.5176471, 0.5176471, 1)
+shader_parameter/color_high = Color(0.8392157, 1, 0.9647059, 1)

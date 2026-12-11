@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ff7o54xeq6ns"]
+
+[ext_resource type="FontFile" uid="uid://dgnwx6ki0sknl" path="res://Count to 11 Assets/bore-blasters-font-zip/BoreBlasters16/Bore Blasters 16.ttf" id="1_ixpsg"]
+[ext_resource type="Script" uid="uid://hrsg6ibbvjve" path="res://Scenes and Scripts/accuracy.gd" id="2_cbbf1"]
+
+[sub_resource type="Theme" id="Theme_7ly1e"]
+default_font = ExtResource("1_ixpsg")
+
+[node name="Accuracy" type="Label" unique_id=1099056714]
+size_flags_horizontal = 4
+theme = SubResource("Theme_7ly1e")
+theme_override_colors/font_color = Color(0, 13.518337, 13.663569, 1)
+script = ExtResource("2_cbbf1")
+
+[node name="Timer" type="Timer" parent="." unique_id=1539836601]
+wait_time = 0.8
+one_shot = true

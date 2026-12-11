@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bnl3phsmyj6p1"]
+
+[ext_resource type="PackedScene" uid="uid://brkm3b0yhqbl" path="res://Scenes and Scripts/number_display_gen.tscn" id="1_kad54"]
+[ext_resource type="PackedScene" uid="uid://bfghn7a05es3i" path="res://Scenes and Scripts/number_display_9.tscn" id="2_bm0y0"]
+
+[node name="NumberDisplayGen9" unique_id=1639293308 instance=ExtResource("1_kad54")]
+scene_to_instance = ExtResource("2_bm0y0")

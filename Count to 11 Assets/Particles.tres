@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dc0vp5i4wg0ja"]
+
+[ext_resource type="Shader" uid="uid://cwxfbo4em4145" path="res://Count to 11 Assets/Particles.gdshader" id="1_3foij"]
+
+[resource]
+shader = ExtResource("1_3foij")
+shader_parameter/g_random_seed = 13.0
+shader_parameter/g_grid_size = Vector2(16.575, 10.405)
+shader_parameter/g_cell_offset = Vector2(-2.405, 1.015)
+shader_parameter/g_speed = Vector2(1.39, -0.625)
+shader_parameter/g_draw_size_min = 0.0950000045125
+shader_parameter/g_draw_size_max = 0.5450000258875
+shader_parameter/g_color_a = Color(1.53403, 0.82765526, 1.004249, 0)
+shader_parameter/g_color_b = Color(0.32816353, 0.57386076, 0.580373, 1)
+shader_parameter/g_rot_global_speed = 2.0
+shader_parameter/g_rot_min_speed = 0.1810000085975
+shader_parameter/g_rot_max_speed = 1.0

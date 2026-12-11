@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cb6cx63f8w371"
+path="res://.godot/imported/miss_sfx.wav-cc256713f2838c0f7aa9571b3d182e33.sample"
+
+[deps]
+
+source_file="res://Count to 11 Assets/miss_sfx.wav"
+dest_files=["res://.godot/imported/miss_sfx.wav-cc256713f2838c0f7aa9571b3d182e33.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

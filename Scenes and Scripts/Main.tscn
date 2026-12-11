@@ -1,0 +1,1841 @@
+[gd_scene format=3 uid="uid://bavkn487gs8dk"]
+
+[ext_resource type="Script" uid="uid://mxkbuw6n3aq8" path="res://Scenes and Scripts/main.gd" id="1_rsgf6"]
+[ext_resource type="PackedScene" uid="uid://dr1nxh10kw66m" path="res://Scenes and Scripts/judgement_line.tscn" id="2_gi1i3"]
+[ext_resource type="PackedScene" uid="uid://djwfl3re1ta3t" path="res://Scenes and Scripts/note_gen_main.tscn" id="2_hamix"]
+[ext_resource type="Material" uid="uid://cqq680dpic7xi" path="res://Count to 11 Assets/Background.tres" id="2_n8tjb"]
+[ext_resource type="Material" uid="uid://ycc0r4gvpvsf" path="res://Count to 11 Assets/background2.tres" id="2_qbp3q"]
+[ext_resource type="Script" uid="uid://c8kxx7h3rkvuw" path="res://Scenes and Scripts/background.gd" id="3_4sujf"]
+[ext_resource type="Material" uid="uid://c8erufylq6leg" path="res://Count to 11 Assets/CRT.tres" id="3_dpkc8"]
+[ext_resource type="PackedScene" uid="uid://dnwf1q8ghmiks" path="res://Scenes and Scripts/note_gen_sub.tscn" id="3_ief3t"]
+[ext_resource type="Texture2D" uid="uid://dcjwr70lvktgy" path="res://Count to 11 Assets/checkerboard.png" id="4_3dxdt"]
+[ext_resource type="Script" uid="uid://gmxe65nuoop3" path="res://Scenes and Scripts/background_2.gd" id="4_4xsb1"]
+[ext_resource type="Script" uid="uid://ckv278fyaima3" path="res://Scenes and Scripts/NoteClear.gd" id="6_u84mp"]
+[ext_resource type="FontFile" uid="uid://dgnwx6ki0sknl" path="res://Count to 11 Assets/bore-blasters-font-zip/BoreBlasters16/Bore Blasters 16.ttf" id="7_3jyd4"]
+[ext_resource type="Script" uid="uid://dc2mdqi3vewha" path="res://Scenes and Scripts/player_feedback_ui.gd" id="8_u84mp"]
+[ext_resource type="AudioStream" uid="uid://bbw4h7ohk6ym8" path="res://Count to 11 Assets/UK_garage_gambler_jam_mix.mp3" id="9_qbp3q"]
+[ext_resource type="PackedScene" uid="uid://ff7o54xeq6ns" path="res://Scenes and Scripts/accuracyfloatlabel.tscn" id="10_3isq8"]
+[ext_resource type="PackedScene" uid="uid://b6n32cwn4n8qc" path="res://Scenes and Scripts/number_display_gen_1.tscn" id="11_ctot2"]
+[ext_resource type="PackedScene" uid="uid://doyrkaacbskn0" path="res://Scenes and Scripts/number_display_gen_2.tscn" id="12_llnpv"]
+[ext_resource type="PackedScene" uid="uid://daqxwtnh67ltv" path="res://Scenes and Scripts/number_display_gen_3.tscn" id="13_w6xlt"]
+[ext_resource type="PackedScene" uid="uid://5tsh8laxnwl2" path="res://Scenes and Scripts/number_display_gen_4.tscn" id="14_7pb2h"]
+[ext_resource type="PackedScene" uid="uid://7ov5gc5h2mfy" path="res://Scenes and Scripts/number_display_gen_5.tscn" id="15_sa1ki"]
+[ext_resource type="PackedScene" uid="uid://coibkltfjmo71" path="res://Scenes and Scripts/number_display_gen_6.tscn" id="16_eddrf"]
+[ext_resource type="PackedScene" uid="uid://cd37u3bk3lgm" path="res://Scenes and Scripts/number_display_gen_7.tscn" id="17_dh8sa"]
+[ext_resource type="PackedScene" uid="uid://qbxi8bxrpo0r" path="res://Scenes and Scripts/number_display_gen_8.tscn" id="18_3isq8"]
+[ext_resource type="PackedScene" uid="uid://bnl3phsmyj6p1" path="res://Scenes and Scripts/number_display_gen_9.tscn" id="19_y1mem"]
+[ext_resource type="PackedScene" uid="uid://fjxyb5kkqf3v" path="res://Scenes and Scripts/number_display_gen_10.tscn" id="20_4sujf"]
+[ext_resource type="PackedScene" uid="uid://cwv5ye1uwpgnq" path="res://Scenes and Scripts/number_display_gen_11.tscn" id="21_3dxdt"]
+[ext_resource type="PackedScene" uid="uid://dmyejdw62b6ss" path="res://Scenes and Scripts/number_display_gen_sub_1.tscn" id="22_dh8sa"]
+[ext_resource type="PackedScene" uid="uid://bcrfuesoolwqd" path="res://Scenes and Scripts/number_display_gen_sub_2.tscn" id="23_3isq8"]
+[ext_resource type="PackedScene" uid="uid://c36sbquujvpei" path="res://Scenes and Scripts/number_display_gen_sub_3.tscn" id="24_y1mem"]
+[ext_resource type="PackedScene" uid="uid://c8440avekhqc6" path="res://Scenes and Scripts/number_display_gen_sub_4.tscn" id="25_4sujf"]
+[ext_resource type="PackedScene" uid="uid://0d8tlndy7aen" path="res://Scenes and Scripts/number_display_gen_sub_5.tscn" id="26_3dxdt"]
+[ext_resource type="PackedScene" uid="uid://bxcb5nrcqtt65" path="res://Scenes and Scripts/number_display_gen_sub_6.tscn" id="27_qbp3q"]
+[ext_resource type="Script" uid="uid://bta1olan0rb2o" path="res://Scenes and Scripts/camera_2d.gd" id="29_y1mem"]
+[ext_resource type="AudioStream" uid="uid://wha0ghag54xk" path="res://Count to 11 Assets/combo_sfx.wav" id="31_u6bte"]
+[ext_resource type="AudioStream" uid="uid://cb6cx63f8w371" path="res://Count to 11 Assets/miss_sfx.wav" id="32_5brxq"]
+[ext_resource type="Material" uid="uid://dc0vp5i4wg0ja" path="res://Count to 11 Assets/Particles.tres" id="32_vk34y"]
+[ext_resource type="Script" uid="uid://dwk5xtr8u58wc" path="res://Scenes and Scripts/particles.gd" id="33_6ndqn"]
+[ext_resource type="Texture2D" uid="uid://qoavqxk4y2tl" path="res://Count to 11 Assets/tilemap.png" id="35_tm7vd"]
+[ext_resource type="PackedScene" uid="uid://c7xo2ug66y2d3" path="res://pause_menu.tscn" id="39_xvggt"]
+
+[sub_resource type="Gradient" id="Gradient_5brxq"]
+offsets = PackedFloat32Array(0.9875, 0.99375, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.25, 0.25, 0.25, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_4dfcq"]
+gradient = SubResource("Gradient_5brxq")
+fill_from = Vector2(1, 1)
+
+[sub_resource type="Gradient" id="Gradient_6ndqn"]
+offsets = PackedFloat32Array(0.98125, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6ndqn"]
+gradient = SubResource("Gradient_6ndqn")
+fill_to = Vector2(0, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rxg2q"]
+size = Vector2(320, 0)
+
+[sub_resource type="Animation" id="Animation_gi1i3"]
+resource_name = "Song1"
+length = 89.0
+step = 0.1
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AudioStreamPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("9_qbp3q")
+}],
+"times": PackedFloat32Array(1)
+}
+tracks/0/use_blend = true
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("NoteGenMain")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.7, 1, 1.3, 1.6, 2.4, 2.6999998, 3, 3.3000002, 4.1, 4.3999996, 4.7, 5, 6.1, 6.4, 6.7, 9.8, 10.1, 10.400001, 10.700001, 11.000001, 11.6, 11.900001, 12.200001, 12.500001, 13.099999, 13.4, 13.7, 16.7, 17, 17.300001, 17.6, 17.9, 18.9, 19.199999, 19.5, 19.800001, 20.8, 21.099998, 21.4, 21.699999, 21.999998, 24.3, 24.599998, 24.9, 25.199999, 25.499998, 26.300001, 26.6, 26.900002, 27.200003, 28, 28.3, 28.6, 28.9, 29.2, 33.7, 34.1, 34.5, 34.9, 35.300003, 35.7, 36.1, 38.7, 39, 39.300003, 39.6, 39.9, 40.7, 40.999996, 41.3, 41.600002, 42.5, 42.8, 43.100002, 43.399998, 43.7, 45.9, 46.2, 46.500004, 46.8, 47.100002, 47.9, 48.199997, 48.5, 48.800003, 49.7, 50, 50.300003, 50.6, 50.9, 52.8, 53.1, 53.399998, 53.7, 54, 54.3, 54.6, 54.9, 55.2, 55.8, 56.1, 56.399998, 56.7, 57, 58.9, 59.9, 60.4, 60.9, 61.4, 61.9, 62.9, 63.3, 63.7, 64.2, 64.59999, 64.99999, 65.5, 65.9, 66.3, 66.8, 67.2, 67.6, 68.9, 69.299995, 69.7, 70.2, 70.59999, 70.99999, 71.5, 71.899994, 72.299995, 72.8, 73.2, 73.6, 74.100006, 74.7, 75.5, 76.09999, 76.9, 77.49999, 78.3, 78.899994, 80, 80.4, 80.8, 81.200005, 81.9, 82.3, 82.7, 83.2, 83.6, 84, 84.4, 84.8, 85.200005),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("NoteGenSub")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(6.9999995, 9, 9.8, 10.8, 11.6, 12.6, 13.400001, 16.800001, 18, 20, 20.7, 21.800001, 22.1, 23.300001, 23.7, 24.100002, 24.500002, 24.900002, 25.300001, 26.8, 27.199999, 27.6, 28, 28.4, 28.8, 29.5, 35.8, 36.4, 38.800003, 40, 42, 42.7, 46.000004, 47.2, 49.2, 49.9, 52.3, 54, 55.8, 57.6, 58.7, 59.899998, 60.4, 60.9, 61.4, 61.9, 62.9, 63.5, 64.2, 64.79999, 65.5, 66.100006, 66.8, 67.399994, 68.9, 69.49999, 70.2, 70.79999, 71.5, 72.09999, 72.8, 73.399994, 74.100006, 74.5, 74.9, 75.5, 75.899994, 76.299995, 76.9, 77.299995, 77.7, 78.3, 78.7, 79.1, 80, 80.8, 81.200005, 81.7, 82.1, 83.2, 84, 84.4, 85),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}, {
+"args": [],
+"method": &"make_note"
+}]
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen1")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(35.899998, 58.7),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen2")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(74, 75.399994, 76.799995, 78.2, 84.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen3")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(6, 12.9, 62.8, 64.09999, 65.4, 66.7, 68.799995, 70.09999, 71.399994, 72.7, 81.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/6/type = "method"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen4")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.5, 2.2, 4, 11.4, 18.699999, 26.1, 40.499996, 47.699997, 80, 83.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/7/type = "method"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen5")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(9.6, 16.5, 20.599998, 24.099998, 27.8, 38.5, 42.399998, 45.7, 49.6, 55.6, 59.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/8/type = "method"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen6")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(33.5),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/9/type = "method"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen7")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/10/type = "method"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen8")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen9")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(52.7),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/12/type = "method"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen10")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/13/type = "method"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("NoteClear/CanvasLayer/1-11Gen/NumberDisplayGen11")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/14/type = "method"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub1")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(6.7, 8.9, 9.7, 10.6, 11.400001, 12.5, 13.3, 16.6, 17.8, 19.999998, 20.7, 28.6, 35.6, 36.2, 38.6, 39.8, 41.8, 42.5, 45.8, 47, 49, 49.7, 52.1, 53.8, 55.5, 57.2, 58.5, 80, 83.2, 84.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/15/type = "method"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub2")
+tracks/15/interp = 1
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(21.7, 62.8, 64.09999, 65.4, 66.7, 68.799995, 70.09999, 71.399994, 72.7, 80.6, 81.5, 83.799995),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/16/type = "method"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub3")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(74, 75.399994, 76.799995, 78.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/17/type = "method"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub4")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/18/type = "method"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub5")
+tracks/18/interp = 1
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(59.7),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}]
+}
+tracks/19/type = "method"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("NoteClear/CanvasLayer/1-6 Sub/NumberDisplayGenSub6")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(23.1, 26.599998),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"number_display"
+}, {
+"args": [],
+"method": &"number_display"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2dgxc"]
+_data = {
+&"Song1": SubResource("Animation_gi1i3")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5brxq"]
+size = Vector2(320, 114)
+
+[sub_resource type="Theme" id="Theme_3jyd4"]
+Label/constants/outline_size = 6
+Label/font_sizes/font_size = 9
+Label/fonts/font = ExtResource("7_3jyd4")
+
+[sub_resource type="Animation" id="Animation_qbp3q"]
+resource_name = "SFX"
+length = 0.25
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sfx/sfx sound")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("31_u6bte")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+
+[sub_resource type="Animation" id="Animation_jshvs"]
+resource_name = "Fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_tm7vd"]
+resource_name = "Flicker"
+length = 0.3
+step = 0.075
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.07692308, 0.15384616, 0.23076925, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xvggt"]
+resource_name = "Flicker2"
+length = 0.3
+step = 0.075
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect2:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.07692308, 0.15384616, 0.23076925, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_6ndqn"]
+resource_name = "Flicker3"
+length = 0.3
+step = 0.075
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect3:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.07692308, 0.15384616, 0.23076925, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0), Color(1, 1, 1, 0.8901961), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_vk34y"]
+resource_name = "FlipFlicker"
+length = 1.3
+step = 0.025
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("FLIP:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.30769232, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("FLIP2:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.30769232, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5brxq"]
+resource_name = "MissSFX"
+length = 0.45
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("sfx/sfx sound")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("32_5brxq")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/0/use_blend = true
+
+[sub_resource type="Animation" id="Animation_4xsb1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("FLIP:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("FLIP2:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TextureRect2:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TextureRect3:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Fade:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_u6bte"]
+_data = {
+&"ComboSFX": SubResource("Animation_qbp3q"),
+&"Fade": SubResource("Animation_jshvs"),
+&"Flicker": SubResource("Animation_tm7vd"),
+&"Flicker2": SubResource("Animation_xvggt"),
+&"Flicker3": SubResource("Animation_6ndqn"),
+&"FlipFlicker1": SubResource("Animation_vk34y"),
+&"MissSFX": SubResource("Animation_5brxq"),
+&"RESET": SubResource("Animation_4xsb1")
+}
+
+[node name="Main" type="Node2D" unique_id=864541939]
+script = ExtResource("1_rsgf6")
+
+[node name="Background2" type="Sprite2D" parent="." unique_id=803531803]
+material = ExtResource("2_qbp3q")
+position = Vector2(475.1452, 87.628265)
+rotation = 1.5707964
+scale = Vector2(0.5958696, 5.368718)
+texture = ExtResource("4_3dxdt")
+script = ExtResource("4_4xsb1")
+
+[node name="Background" type="Panel" parent="." unique_id=2088979674]
+material = ExtResource("2_n8tjb")
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 328.0
+offset_bottom = 184.0
+script = ExtResource("3_4sujf")
+
+[node name="Guide" type="Panel" parent="." unique_id=1792734812]
+modulate = Color(0, 5.233, 9.705, 0.706)
+offset_left = 72.0
+offset_top = -8.0
+offset_right = 120.0
+offset_bottom = 152.0
+
+[node name="Guide2" type="Panel" parent="." unique_id=1405641537]
+modulate = Color(0, 5.2333927, 9.704628, 0.7058824)
+offset_left = 200.0
+offset_top = -8.0
+offset_right = 248.0
+offset_bottom = 152.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=388419604]
+modulate = Color(1, 1, 1, 0)
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 336.0
+offset_bottom = 192.0
+texture = SubResource("GradientTexture2D_4dfcq")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1702932880]
+modulate = Color(1, 1, 1, 0)
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 328.0
+offset_bottom = 184.0
+texture = SubResource("GradientTexture2D_6ndqn")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=1112740487]
+modulate = Color(1, 1, 1, 0)
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 328.0
+offset_bottom = 184.0
+texture = SubResource("GradientTexture2D_6ndqn")
+
+[node name="Detector" type="Node2D" parent="." unique_id=1394324695]
+
+[node name="Area2D" type="Area2D" parent="Detector" unique_id=1981702541]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detector/Area2D" unique_id=1117658564]
+position = Vector2(160, 152)
+shape = SubResource("RectangleShape2D_rxg2q")
+
+[node name="JudgementLine" parent="Detector" unique_id=885916959 instance=ExtResource("2_gi1i3")]
+position = Vector2(160, 152)
+
+[node name="NoteGenMain" parent="." unique_id=1326483445 instance=ExtResource("2_hamix")]
+position = Vector2(96, 0)
+
+[node name="NoteGenSub" parent="." unique_id=1305867678 instance=ExtResource("3_ief3t")]
+position = Vector2(224, 0)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2077348402]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1695443453]
+libraries/ = SubResource("AnimationLibrary_2dgxc")
+autoplay = &"Song1"
+
+[node name="NoteClear" type="Area2D" parent="." unique_id=646791637]
+script = ExtResource("6_u84mp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NoteClear" unique_id=1172217053]
+position = Vector2(160, 296)
+shape = SubResource("RectangleShape2D_5brxq")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="NoteClear" unique_id=1446493440]
+
+[node name="MarginContainer" type="MarginContainer" parent="NoteClear/CanvasLayer" unique_id=28748931]
+anchors_preset = -1
+anchor_right = 0.975
+anchor_bottom = 0.97800004
+offset_left = 8.0
+offset_top = 8.0
+offset_bottom = -0.040008545
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_3jyd4")
+
+[node name="PlayerFeedbackUI" type="VBoxContainer" parent="NoteClear/CanvasLayer/MarginContainer" unique_id=77951081]
+layout_mode = 2
+script = ExtResource("8_u84mp")
+scene_to_instance = ExtResource("10_3isq8")
+
+[node name="Score" type="Label" parent="NoteClear/CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=1941319430]
+layout_mode = 2
+size_flags_horizontal = 8
+text = "Score: 0"
+
+[node name="Accuracy" type="Label" parent="NoteClear/CanvasLayer/MarginContainer/PlayerFeedbackUI" unique_id=763951603]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Timer" type="Timer" parent="NoteClear/CanvasLayer/MarginContainer/PlayerFeedbackUI/Accuracy" unique_id=509212542]
+wait_time = 0.2
+one_shot = true
+
+[node name="1-11Gen" type="Node2D" parent="NoteClear/CanvasLayer" unique_id=1690293846]
+position = Vector2(80, 96)
+metadata/_edit_group_ = true
+
+[node name="NumberDisplayGen1" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=1639293308 instance=ExtResource("11_ctot2")]
+
+[node name="NumberDisplayGen2" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=42700775 instance=ExtResource("12_llnpv")]
+
+[node name="NumberDisplayGen3" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=487163194 instance=ExtResource("13_w6xlt")]
+
+[node name="NumberDisplayGen4" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=881260216 instance=ExtResource("14_7pb2h")]
+
+[node name="NumberDisplayGen5" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=239348100 instance=ExtResource("15_sa1ki")]
+
+[node name="NumberDisplayGen6" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=241133439 instance=ExtResource("16_eddrf")]
+
+[node name="NumberDisplayGen7" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=607538525 instance=ExtResource("17_dh8sa")]
+
+[node name="NumberDisplayGen8" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=2106167675 instance=ExtResource("18_3isq8")]
+
+[node name="NumberDisplayGen9" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=1616845582 instance=ExtResource("19_y1mem")]
+
+[node name="NumberDisplayGen10" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=1516195387 instance=ExtResource("20_4sujf")]
+
+[node name="NumberDisplayGen11" parent="NoteClear/CanvasLayer/1-11Gen" unique_id=149081179 instance=ExtResource("21_3dxdt")]
+
+[node name="1-6 Sub" type="Node2D" parent="NoteClear/CanvasLayer" unique_id=1082425546]
+position = Vector2(168, 16)
+metadata/_edit_group_ = true
+
+[node name="NumberDisplayGenSub1" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=843735167 instance=ExtResource("22_dh8sa")]
+position = Vector2(40, 80)
+
+[node name="NumberDisplayGenSub2" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=1671071386 instance=ExtResource("23_3isq8")]
+position = Vector2(40, 80)
+
+[node name="NumberDisplayGenSub3" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=1874422282 instance=ExtResource("24_y1mem")]
+position = Vector2(40, 80)
+
+[node name="NumberDisplayGenSub4" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=1327029246 instance=ExtResource("25_4sujf")]
+position = Vector2(40, 80)
+
+[node name="NumberDisplayGenSub5" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=970755870 instance=ExtResource("26_3dxdt")]
+position = Vector2(40, 80)
+
+[node name="NumberDisplayGenSub6" parent="NoteClear/CanvasLayer/1-6 Sub" unique_id=2072739465 instance=ExtResource("27_qbp3q")]
+position = Vector2(40, 80)
+
+[node name="Particles" type="ColorRect" parent="NoteClear/CanvasLayer" unique_id=2125779811]
+modulate = Color(1, 1, 1, 0)
+material = ExtResource("32_vk34y")
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 328.0
+offset_bottom = 184.0
+script = ExtResource("33_6ndqn")
+
+[node name="sfx" type="AnimationPlayer" parent="." unique_id=918439931]
+libraries/ = SubResource("AnimationLibrary_u6bte")
+
+[node name="sfx sound" type="AudioStreamPlayer" parent="sfx" unique_id=582727426]
+volume_db = 8.878
+pitch_scale = 1.5
+
+[node name="CRT" type="Panel" parent="." unique_id=1282814842]
+material = ExtResource("3_dpkc8")
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 328.0
+offset_bottom = 184.0
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1606033482]
+position = Vector2(160, 90)
+ignore_rotation = false
+zoom = Vector2(1.2, 1.2)
+script = ExtResource("29_y1mem")
+
+[node name="Events" type="Node2D" parent="." unique_id=1165733997]
+
+[node name="FirstDrop" type="Timer" parent="Events" unique_id=2085091472]
+wait_time = 7.5
+autostart = true
+
+[node name="FirstDropDoubleZoom" type="Timer" parent="Events" unique_id=1214793598]
+wait_time = 8.0
+autostart = true
+
+[node name="NormalZoom1" type="Timer" parent="Events" unique_id=927353540]
+wait_time = 8.299999999999999
+autostart = true
+
+[node name="SecondDrop" type="Timer" parent="Events" unique_id=1027605965]
+wait_time = 14.8
+autostart = true
+
+[node name="DropZoomOut" type="Timer" parent="Events" unique_id=1061391418]
+wait_time = 14.876
+autostart = true
+
+[node name="DropZoomIn" type="Timer" parent="Events" unique_id=1398929330]
+wait_time = 14.952
+autostart = true
+
+[node name="BacktoNormal" type="Timer" parent="Events" unique_id=934430945]
+wait_time = 15.028
+autostart = true
+
+[node name="DootDootDoot" type="Timer" parent="Events" unique_id=1311673075]
+wait_time = 22.5
+autostart = true
+
+[node name="DootBack" type="Timer" parent="Events" unique_id=710388585]
+wait_time = 22.700000000000003
+autostart = true
+
+[node name="Bam" type="Timer" parent="Events" unique_id=1173791178]
+wait_time = 37.5
+autostart = true
+
+[node name="FlickAgain" type="Timer" parent="Events" unique_id=525916090]
+wait_time = 44.099999999999994
+autostart = true
+
+[node name="DropIn" type="Timer" parent="Events" unique_id=2013074897]
+wait_time = 50.8
+autostart = true
+
+[node name="DropInDoubZoom" type="Timer" parent="Events" unique_id=861020261]
+wait_time = 51.4
+autostart = true
+
+[node name="ZoomAgainOut" type="Timer" parent="Events" unique_id=1200249875]
+wait_time = 51.7
+autostart = true
+
+[node name="Wewaawoo" type="Timer" parent="Events" unique_id=1077504465]
+wait_time = 62.2
+autostart = true
+
+[node name="WouuEnd" type="Timer" parent="Events" unique_id=1167764914]
+wait_time = 63.0
+autostart = true
+
+[node name="FinalStretch" type="Timer" parent="Events" unique_id=1146364053]
+wait_time = 68.60000000000001
+autostart = true
+
+[node name="DoozyStart" type="Timer" parent="Events" unique_id=1858829123]
+wait_time = 70.5
+autostart = true
+
+[node name="Doozy2" type="Timer" parent="Events" unique_id=553722478]
+wait_time = 71.9
+autostart = true
+
+[node name="Doozy3" type="Timer" parent="Events" unique_id=1426727834]
+wait_time = 73.30000000000001
+autostart = true
+
+[node name="Doozy4" type="Timer" parent="Events" unique_id=1597736630]
+wait_time = 74.7
+autostart = true
+
+[node name="Doozy5" type="Timer" parent="Events" unique_id=708810860]
+wait_time = 76.10000000000001
+autostart = true
+
+[node name="ClosingTime" type="Timer" parent="Events" unique_id=301799837]
+wait_time = 85.2
+autostart = true
+
+[node name="ClosingTime2" type="Timer" parent="Events" unique_id=1971055042]
+wait_time = 85.275
+autostart = true
+
+[node name="ClosingTime3" type="Timer" parent="Events" unique_id=1857356244]
+wait_time = 85.35000000000001
+autostart = true
+
+[node name="ClosingTime4" type="Timer" parent="Events" unique_id=983063598]
+wait_time = 85.42500000000001
+autostart = true
+
+[node name="Results" type="Timer" parent="Events" unique_id=1007913473]
+wait_time = 89.0
+autostart = true
+
+[node name="FLIP" type="Sprite2D" parent="." unique_id=2115745576]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(170, 85)
+scale = Vector2(3, 3)
+texture = ExtResource("35_tm7vd")
+hframes = 34
+vframes = 24
+frame = 606
+
+[node name="FLIP2" type="Sprite2D" parent="." unique_id=2061265282]
+modulate = Color(1, 1, 1, 0)
+position = Vector2(145, 85)
+scale = Vector2(3, 3)
+texture = ExtResource("35_tm7vd")
+hframes = 34
+vframes = 24
+frame = 608
+
+[node name="Fade" type="TextureRect" parent="." unique_id=653732065]
+modulate = Color(1, 1, 1, 0)
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 336.0
+offset_bottom = 192.0
+texture = SubResource("GradientTexture2D_6ndqn")
+
+[node name="PauseMenu" parent="." unique_id=974500409 instance=ExtResource("39_xvggt")]
+visible = false
+
+[connection signal="area_entered" from="NoteClear" to="NoteClear" method="_on_area_entered"]

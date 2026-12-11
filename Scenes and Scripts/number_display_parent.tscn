@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://bsxbg2bachok0"]
+
+[ext_resource type="Script" uid="uid://dnq6bnrqk616d" path="res://number_display.gd" id="1_uoycf"]
+[ext_resource type="FontFile" uid="uid://dgnwx6ki0sknl" path="res://Count to 11 Assets/bore-blasters-font-zip/BoreBlasters16/Bore Blasters 16.ttf" id="2_wog5y"]
+
+[sub_resource type="Theme" id="Theme_306vf"]
+default_font = ExtResource("2_wog5y")
+Label/constants/outline_size = 12
+Label/font_sizes/font_size = 50
+
+[node name="NumberDisplayParent" type="Node2D" unique_id=382899445]
+script = ExtResource("1_uoycf")
+
+[node name="Label" type="Label" parent="." unique_id=1795953695]
+offset_right = 40.0
+offset_bottom = 23.0
+theme = SubResource("Theme_306vf")
+text = "0"

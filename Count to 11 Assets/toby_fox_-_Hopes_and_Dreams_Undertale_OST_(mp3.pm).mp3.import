@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ba1h0afp8f1ld"
+path="res://.godot/imported/toby_fox_-_Hopes_and_Dreams_Undertale_OST_(mp3.pm).mp3-f6bde798018d2c178707a5f2f2acace5.mp3str"
+
+[deps]
+
+source_file="res://Count to 11 Assets/toby_fox_-_Hopes_and_Dreams_Undertale_OST_(mp3.pm).mp3"
+dest_files=["res://.godot/imported/toby_fox_-_Hopes_and_Dreams_Undertale_OST_(mp3.pm).mp3-f6bde798018d2c178707a5f2f2acace5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

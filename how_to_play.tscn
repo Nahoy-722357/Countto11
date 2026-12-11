@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://uh4apxpi606j"]
+
+[ext_resource type="FontFile" uid="uid://dgnwx6ki0sknl" path="res://Count to 11 Assets/bore-blasters-font-zip/BoreBlasters16/Bore Blasters 16.ttf" id="1_1ad62"]
+[ext_resource type="Script" uid="uid://bil1odq0xje" path="res://how_to_play.gd" id="1_g0446"]
+
+[sub_resource type="Theme" id="Theme_1ad62"]
+default_font = ExtResource("1_1ad62")
+Label/constants/outline_size = 8
+Label/font_sizes/font_size = 11
+
+[sub_resource type="Theme" id="Theme_g0446"]
+default_font = ExtResource("1_1ad62")
+Button/constants/outline_size = 8
+
+[node name="How to Play" type="Control" unique_id=938520916]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_g0446")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1266348278]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1079564174]
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 328.0
+offset_bottom = 184.0
+color = Color(0.3019608, 0.8, 0.7411765, 1)
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1255124347]
+offset_left = 8.0
+offset_top = 16.0
+offset_right = 1269.0
+offset_bottom = 133.0
+theme = SubResource("Theme_1ad62")
+text = "Read the left and right numbers,
+and click the same amount as shown 
+on screen. Click spacebar for left
+number, and Enter for the Right.
+Only follow the numbers. Visuals
+May try to trick you! 
+
+GOODLUCK!"
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=167423273]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 232.0
+offset_top = -36.0
+offset_right = 318.0
+offset_bottom = -5.0
+grow_vertical = 0
+theme = SubResource("Theme_g0446")
+text = "<Back>"
+flat = true
+
+[connection signal="pressed" from="CanvasLayer/Button" to="." method="_on_button_pressed"]

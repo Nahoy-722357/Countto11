@@ -1,0 +1,243 @@
+[gd_scene format=3 uid="uid://u5ph4bksoprv"]
+
+[ext_resource type="PackedScene" uid="uid://dsp38011f66q" path="res://Scenes and Scripts/parent_note.tscn" id="1_qttcd"]
+[ext_resource type="Texture2D" uid="uid://dgvsbh650jaxx" path="res://Count to 11 Assets/Gameplay Elements/Main Note.png" id="2_fuaf3"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s2be2"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ln8p0"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_csvv6"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u30by"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(960, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nulse"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(1280, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y8lev"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(0, 320, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_76mii"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(320, 320, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v73b3"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(640, 320, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mh60w"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(960, 320, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b42xo"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(1280, 320, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f760c"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(0, 640, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sg2c5"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(320, 640, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ip2jl"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(640, 640, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dq706"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(960, 640, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_83ldp"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(1280, 640, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mlttm"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(0, 960, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6iwh3"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(320, 960, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mtkwu"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(640, 960, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_se34i"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(960, 960, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0i218"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(1280, 960, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wecj"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(0, 1280, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ttht"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(320, 1280, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_alu6v"]
+atlas = ExtResource("2_fuaf3")
+region = Rect2(640, 1280, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ep30d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s2be2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ln8p0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_csvv6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u30by")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nulse")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y8lev")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_76mii")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v73b3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mh60w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b42xo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f760c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sg2c5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ip2jl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dq706")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_83ldp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mlttm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6iwh3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mtkwu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_se34i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0i218")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wecj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ttht")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_alu6v")
+}],
+"loop": 1,
+"name": &"Main Note",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nojeg"]
+size = Vector2(87, 28.125)
+
+[sub_resource type="Animation" id="Animation_qttcd"]
+resource_name = "FadeOut"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.40000004),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fuaf3"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_s2be2"]
+_data = {
+&"FadeOut": SubResource("Animation_qttcd"),
+&"RESET": SubResource("Animation_fuaf3")
+}
+
+[node name="MainNote" unique_id=758867612 instance=ExtResource("1_qttcd")]
+self_modulate = Color(18.684072, 8.465374, 18.892002, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." index="0" unique_id=2113702408]
+position = Vector2(72, 88)
+sprite_frames = SubResource("SpriteFrames_ep30d")
+animation = &"Main Note"
+
+[node name="MainNotePerfect" type="Area2D" parent="." index="1" unique_id=1992364289]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MainNotePerfect" index="0" unique_id=2007055777]
+position = Vector2(0, -1.9062502)
+scale = Vector2(1.5, 1.5)
+shape = SubResource("RectangleShape2D_nojeg")
+
+[node name="MainNoteGood" type="Area2D" parent="." index="2" unique_id=301640584]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MainNoteGood" index="0" unique_id=2112526628]
+position = Vector2(0, 33)
+shape = SubResource("RectangleShape2D_nojeg")
+
+[node name="MainNoteGood2" type="Area2D" parent="." index="3" unique_id=667110473]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MainNoteGood2" index="0" unique_id=324679977]
+position = Vector2(1, -37)
+shape = SubResource("RectangleShape2D_nojeg")
+
+[node name="AnimationPlayerMain" type="AnimationPlayer" parent="." index="4" unique_id=371837702]
+libraries/ = SubResource("AnimationLibrary_s2be2")

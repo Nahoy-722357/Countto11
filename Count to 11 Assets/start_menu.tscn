@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://bgadh41qbp5wc"]
+
+[ext_resource type="Material" uid="uid://5wsut3aiw0d3" path="res://Count to 11 Assets/StartBG.tres" id="1_qslb7"]
+[ext_resource type="Script" uid="uid://bw72h684dnky5" path="res://Count to 11 Assets/start_menu.gd" id="1_yfoow"]
+[ext_resource type="FontFile" uid="uid://dgnwx6ki0sknl" path="res://Count to 11 Assets/bore-blasters-font-zip/BoreBlasters16/Bore Blasters 16.ttf" id="2_hylgm"]
+[ext_resource type="AudioStream" uid="uid://dtyp4pcq3gvfd" path="res://Count to 11 Assets/main_menu_gambler_jam_mix.mp3" id="4_nafwg"]
+
+[sub_resource type="Theme" id="Theme_yfoow"]
+default_font = ExtResource("2_hylgm")
+Button/constants/outline_size = 11
+Button/font_sizes/font_size = 21
+
+[sub_resource type="Animation" id="Animation_6vw0a"]
+resource_name = "MenuSong"
+length = 62.666668
+tracks/0/type = "audio"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayerStart/AudioStreamPlayer")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("4_nafwg")
+}],
+"times": PackedFloat32Array(0.099999905)
+}
+tracks/0/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ncsb4"]
+_data = {
+&"MenuSong": SubResource("Animation_6vw0a")
+}
+
+[node name="StartMenu" type="CanvasLayer" unique_id=268323966]
+script = ExtResource("1_yfoow")
+
+[node name="Panel" type="Panel" parent="." unique_id=1224590587]
+material = ExtResource("1_qslb7")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=108951705]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.5
+offset_top = -48.5
+offset_right = 93.5
+offset_bottom = 52.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_yfoow")
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=395325348]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Start"
+flat = true
+
+[node name="How to Play" type="Button" parent="VBoxContainer" unique_id=1537799841]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "How to Play"
+flat = true
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=260833899]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Quit
+"
+flat = true
+
+[node name="AnimationPlayerStart" type="AnimationPlayer" parent="." unique_id=896906065]
+libraries/ = SubResource("AnimationLibrary_ncsb4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="AnimationPlayerStart" unique_id=439130425]
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/How to Play" to="." method="_on_how_to_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

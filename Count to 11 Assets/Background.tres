@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cqq680dpic7xi"]
+
+[ext_resource type="Shader" uid="uid://cbr7cvcwww2j4" path="res://Count to 11 Assets/Background.gdshader" id="1_rreda"]
+
+[resource]
+shader = ExtResource("1_rreda")
+shader_parameter/bottom_color = Color(1, 0.5176471, 0.5176471, 1)
+shader_parameter/top_color = Color(0.8392157, 1, 0.9647059, 1)
+shader_parameter/wave_amp = 0.4850000230375
+shader_parameter/wave_size = 3.6670001266825
+shader_parameter/wave_time_mul = 0.45200001821012
+shader_parameter/total_phases = 17

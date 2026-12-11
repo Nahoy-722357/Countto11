@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bbw4h7ohk6ym8"
+path="res://.godot/imported/UK_garage_gambler_jam_mix.mp3-952e01dc79aaedd2415bf5925c2c3055.mp3str"
+
+[deps]
+
+source_file="res://Count to 11 Assets/UK_garage_gambler_jam_mix.mp3"
+dest_files=["res://.godot/imported/UK_garage_gambler_jam_mix.mp3-952e01dc79aaedd2415bf5925c2c3055.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ceoy36ck0rpp3"]
+
+[ext_resource type="PackedScene" uid="uid://brkm3b0yhqbl" path="res://Scenes and Scripts/number_display_gen.tscn" id="1_x88v8"]
+
+[node name="NumberDisplayGenSub" unique_id=1639293308 instance=ExtResource("1_x88v8")]

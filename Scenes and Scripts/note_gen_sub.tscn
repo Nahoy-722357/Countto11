@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dnwf1q8ghmiks"]
+
+[ext_resource type="PackedScene" uid="uid://dd5m0ej1udjob" path="res://Scenes and Scripts/note_gen.tscn" id="1_r3inc"]
+[ext_resource type="PackedScene" uid="uid://bwm3i032prs2" path="res://Scenes and Scripts/sub_note.tscn" id="2_s7k2e"]
+
+[node name="NoteGenSub" unique_id=1326483445 instance=ExtResource("1_r3inc")]
+scene_to_instance = ExtResource("2_s7k2e")
